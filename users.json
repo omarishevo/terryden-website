@@ -1,0 +1,6 @@
+{
+  "shevomar1@gmail.com": {
+    "password_hash": "scrypt:32768:8:1$CrFjLuZ7ZTXaH5Oy$13c9a7b9168b6f1d5f58405c3e8d86bd57473b6bab4a1c88a0eec310e90f62c354b76272ce257fb263d090092a4abc6b6db4ba926e7f25bed01329f484c8a167",
+    "name": "Client"
+  }
+}
